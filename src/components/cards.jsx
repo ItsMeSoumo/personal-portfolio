@@ -312,8 +312,18 @@ section {
   padding: 2rem 0;
 }
 
+.about .intro-right {
+  margin-top: clamp(2.5rem, 5.5vw, 4.5rem);
+}
+
 .about .intro-right p {
   color: #2a2a2a; /* better contrast on light glass bg */
+}
+
+@media (max-width: 1000px) {
+  .about .intro-right {
+    margin-top: 1.5rem;
+  }
 }
 
 /* Small heading for subsections inside About */
@@ -805,18 +815,26 @@ color: #141414;
             <div className="story-timeline">
               <div className="story-item">
                 <span className="dot" />
-                <span className="year">May–Sep 2025</span>
+                <span className="year">Dec 2025–Present</span>
                 <div className="story-copy">
-                  <div className="title">Freelance Software Developer · Growmint (Remote)</div>
-                  <div className="desc">Core team member; led frontend on client & internal projects. Stack: Next.js, MERN.</div>
+                  <div className="title">AI Systems Engineer · Pixxel Orbit</div>
+                  <div className="desc">Hosted enterprise automation pipelines on AWS EC2 using Docker; built conversational voice assistants (Vapi AI) and production RAG pipelines.</div>
                 </div>
               </div>
               <div className="story-item">
                 <span className="dot" />
-                <span className="year">Oct 2024–Jan 2025</span>
+                <span className="year">Oct 2025–Mar 2026</span>
                 <div className="story-copy">
-                  <div className="title">MERN Stack Developer · Euphoria GenX (Hybrid)</div>
-                  <div className="desc">Built a real‑time chat app; contributed across React & Node; shipped features end‑to‑end.</div>
+                  <div className="title">Backend Developer · Fairpay Techworks (Remote)</div>
+                  <div className="desc">Built FastAPI APIs with SQLAlchemy & Alembic; integrated Groq API for voice-to-text; standardized LLM prompt libraries and dynamic dashboards.</div>
+                </div>
+              </div>
+              <div className="story-item">
+                <span className="dot" />
+                <span className="year">May–Sep 2025</span>
+                <div className="story-copy">
+                  <div className="title">Full Stack Developer Intern · Growmint (Remote)</div>
+                  <div className="desc">Built responsive production web applications using Next.js, React, Tailwind CSS, and MongoDB; crafted modular UI components with Redux.</div>
                 </div>
               </div>
             </div>
@@ -863,12 +881,12 @@ color: #141414;
                       <span>01</span>
                     </div>
                     <div className="card-copy">
-                      <p>Discovery</p>
-                      <p>Audit</p>
-                      <p>User Flow</p>
-                      <p>Site Map</p>
-                      <p>Personas</p>
-                      <p>Strategy</p>
+                      <p>React.js</p>
+                      <p>Next.js</p>
+                      <p>Tailwind CSS</p>
+                      <p>Redux</p>
+                      <p>Framer Motion</p>
+                      <p>GSAP</p>
                     </div>
                     <div className="card-title">
                       <span>01</span>
@@ -898,12 +916,12 @@ color: #141414;
                       <span>02</span>
                     </div>
                     <div className="card-copy">
-                      <p>HTML/CSS</p>
-                      <p>GSAP Motion</p>
-                      <p>Responsive</p>
-                      <p>Optimization</p>
-                      <p>Visual Style</p>
-                      <p>Interaction</p>
+                      <p>Node.js</p>
+                      <p>Express.js</p>
+                      <p>FastAPI</p>
+                      <p>REST APIs</p>
+                      <p>Socket.IO</p>
+                      <p>JWT Auth</p>
                     </div>
                     <div className="card-title">
                       <span>02</span>
@@ -933,12 +951,12 @@ color: #141414;
                       <span>03</span>
                     </div>
                     <div className="card-copy">
-                      <p>Node</p>
-                      <p>Express</p>
-                      <p>Next.js</p>
-                      <p>React</p>
-                      <p>Firebase</p>
                       <p>MongoDB</p>
+                      <p>PostgreSQL</p>
+                      <p>Firebase</p>
+                      <p>Docker</p>
+                      <p>AWS EC2</p>
+                      <p>Vapi AI</p>
                     </div>
                     <div className="card-title">
                       <span>03</span>
@@ -973,12 +991,12 @@ color: #141414;
                     <span>01</span>
                   </div>
                   <div className="card-copy">
-                    <p>Discovery</p>
-                    <p>Audit</p>
-                    <p>User Flow</p>
-                    <p>Site Map</p>
-                    <p>Personas</p>
-                    <p>Strategy</p>
+                    <p>React.js</p>
+                    <p>Next.js</p>
+                    <p>Tailwind CSS</p>
+                    <p>Redux</p>
+                    <p>Framer Motion</p>
+                    <p>GSAP</p>
                   </div>
                   <div className="card-title">
                     <span>01</span>
@@ -1008,12 +1026,12 @@ color: #141414;
                     <span>02</span>
                   </div>
                   <div className="card-copy">
-                    <p>HTML/CSS</p>
-                    <p>GSAP Motion</p>
-                    <p>Responsive</p>
-                    <p>Optimization</p>
-                    <p>Visual Style</p>
-                    <p>Interaction</p>
+                    <p>Node.js</p>
+                    <p>Express.js</p>
+                    <p>FastAPI</p>
+                    <p>REST APIs</p>
+                    <p>Socket.IO</p>
+                    <p>JWT Auth</p>
                   </div>
                   <div className="card-title">
                     <span>02</span>
@@ -1043,12 +1061,12 @@ color: #141414;
                     <span>03</span>
                   </div>
                   <div className="card-copy">
-                    <p>Node</p>
-                    <p>Express</p>
-                    <p>Next.js</p>
-                    <p>React</p>
-                    <p>Firebase</p>
                     <p>MongoDB</p>
+                    <p>PostgreSQL</p>
+                    <p>Firebase</p>
+                    <p>Docker</p>
+                    <p>AWS EC2</p>
+                    <p>Vapi AI</p>
                   </div>
                   <div className="card-title">
                     <span>03</span>

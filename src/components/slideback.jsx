@@ -676,14 +676,14 @@ p {
             <a className="pill" href="mailto:soumo2020.saha@gmail.com">soumo2020.saha@gmail.com</a>
             <a
               className="pill"
-              href="/SOUMODEEP_SAHA-RESUME.pdf"
-              download="SOUMODEEP_SAHA-RESUME.pdf"
+              href="/SOUMODEEP_SAHA_RESUME.pdf"
+              download="SOUMODEEP_SAHA_RESUME.pdf"
               rel="noopener noreferrer"
             >
               Resume
               <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M5 19h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M5 19h14" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/>
               </svg>
             </a>
           </div>
