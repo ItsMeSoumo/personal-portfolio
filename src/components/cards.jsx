@@ -349,8 +349,8 @@ box-shadow: 0 10px 30px rgba(0,0,0,0.06);
 
 .story-item {
 display: grid;
-grid-template-columns: auto 110px 1fr;
-gap: 1rem;
+grid-template-columns: auto 150px 1fr;
+gap: 1.25rem;
 align-items: start;
 padding: 14px 8px;
 border-bottom: 1px solid rgba(20,20,20,0.06);
@@ -368,10 +368,11 @@ box-shadow: 0 0 0 4px rgba(139,92,246,0.15);
 
 .story-item .year {
 font-family: "DM Mono", monospace;
-font-size: 0.9rem;
-letter-spacing: 0.06em;
+font-size: 0.8rem;
+letter-spacing: 0.03em;
 color: rgba(20,20,20,0.6);
 padding-top: 2px;
+white-space: nowrap;
 }
 
 .story-copy .title {
@@ -389,11 +390,29 @@ color: #141414;
 
 @media (max-width: 1000px) {
   .story-item {
-    grid-template-columns: auto 88px 1fr;
+    grid-template-columns: auto 135px 1fr;
     gap: 0.75rem;
   }
-  .story-item .year { font-size: 0.8rem; }
+  .story-item .year {
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
   .story-copy .desc { font-size: 0.9rem; }
+}
+
+@media (max-width: 560px) {
+  .story-item {
+    grid-template-columns: auto 1fr;
+    gap: 0.25rem 0.75rem;
+  }
+  .story-item .year {
+    grid-column: 2;
+    font-size: 0.75rem;
+    white-space: normal;
+  }
+  .story-item .story-copy {
+    grid-column: 2;
+  }
 }
 
 /* Scroll down indicator (restored) */
@@ -831,7 +850,7 @@ color: #141414;
               </div>
               <div className="story-item">
                 <span className="dot" />
-                <span className="year">May–Sep 2025</span>
+                <span className="year">May 2025–Sep 2025</span>
                 <div className="story-copy">
                   <div className="title">Full Stack Developer Intern · Growmint (Remote)</div>
                   <div className="desc">Built responsive production web applications using Next.js, React, Tailwind CSS, and MongoDB; crafted modular UI components with Redux.</div>
